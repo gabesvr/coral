@@ -46,6 +46,6 @@ A lista completa e a parte de privacidade estão no [README em inglês](README.m
 
 ## Créditos
 
-Feito por [Gabriel](https://github.com/gabesvr) com o Claude Code. Licença [MIT](LICENSE).
+Feito por [Gabriel](https://github.com/gabesvr). Licença [MIT](LICENSE).
 
 O Coral é um projeto de fã, não oficial, inspirado no caranguejinho do Claude Code. Não tem vínculo com a Anthropic nem aprovação dela.

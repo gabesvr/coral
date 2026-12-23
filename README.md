@@ -88,6 +88,6 @@ rm -r ~/.local/bin/coral ~/.local/share/coral ~/.config/coral
 
 ## Credits
 
-Made by [Gabriel](https://github.com/gabesvr) with Claude Code. Released under the [MIT License](LICENSE).
+Made by [Gabriel](https://github.com/gabesvr). Released under the [MIT License](LICENSE).
 
 Coral is an unofficial fan project, inspired by the little crab from Claude Code. It is not affiliated with or endorsed by Anthropic.
