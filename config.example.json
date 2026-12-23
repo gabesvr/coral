@@ -1,0 +1,10 @@
+{
+    "when": "always",
+    "screen": "",
+    "dockWidth": 0,
+    "islandWidth": 0,
+    "islandHeight": 36,
+    "islandTop": 8,
+    "barHeight": 0,
+    "messages": false
+}

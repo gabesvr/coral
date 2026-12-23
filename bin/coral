@@ -1,0 +1,20 @@
+#!/bin/sh
+# coral: start, stop and play with Coral
+dir=$(dirname "$(dirname "$(readlink -f "$0")")")/shell
+qs=$(command -v qs || command -v quickshell) || { echo "coral: quickshell is not installed" >&2; exit 1; }
+export QT_QUICK_BACKEND="${QT_QUICK_BACKEND:-software}"    # a crab does not need your GPU
+
+case "${1:-start}" in
+    start)  "$qs" -p "$dir" ipc show >/dev/null 2>&1 && { echo "coral: already running"; exit 0; }
+            exec "$qs" -p "$dir" -d ;;
+    run)    exec "$qs" -p "$dir" ;;
+    stop)   exec "$qs" -p "$dir" kill ;;
+    toggle) exec "$qs" -p "$dir" ipc call app toggle ;;
+    play)   exec "$qs" -p "$dir" ipc call coral play "${2:?usage: coral play <action>}" ;;
+    hang)   exec "$qs" -p "$dir" ipc call coral visit ;;
+    home)   exec "$qs" -p "$dir" ipc call coral home ;;
+    info)   exec "$qs" -p "$dir" ipc call coral info ;;
+    *)      echo "usage: coral [start|run|stop|toggle|hang|home|info|play <action>]"
+            echo "actions: happy love wave snip bubble stretch dizzy dance type think sip laugh wow curious listen sleep"
+            [ "$1" = help ] || [ "$1" = --help ] || [ "$1" = -h ] ;;
+esac
